@@ -17,7 +17,7 @@
 - 20.11.2026 Klausur, Themen: Datenbanken, Informationsgesellschaft und Datensicherheit (Brückenkurs)  
 - 26.11.2026 Rückgabe Klausur, Informationsgesellschaft und Datensicherheit (Basiskurs) bis einschließlich powermod-Verfahren
 - 03.12.2026 Informationsgesellschaft und Datensicherheit (Basiskurs) bis vor Diffie-Hellman-Schlüsselaustausch
-- 04.12.2026  
+- 04.12.2026 Informationsgesellschaft und Datensicherheit (Basiskurs) Diffie-Hellman-Schlüsselaustausch und RSA-Verschlüsselung
 - 10.12.2026
 - 17.12.2026
 - 18.12.2026
