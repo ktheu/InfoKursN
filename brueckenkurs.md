@@ -45,4 +45,6 @@
 [AlgoBwinf](https://algo.bwinf.de/) - [Jwinf](https://jwinf.de/contest/training) 
 
 
-[Tagebuch](./brueckenkurs2026_27.md) - [Merkhilfen](./merkhilfen/merkhilfen.md) - [Zettel](https://ktheu.github.io/Infokurs_Uebungen/notebooks/index.html?path=zettel.ipynb) - [Aktuell](./brueckenkurs_aktuell.md) 
+[Tagebuch](./brueckenkurs2026_27.md) - [Merkhilfen](./merkhilfen/merkhilfen.md) - [Jupyterlite](https://ktheu.github.io/Infokurs_Uebungen/notebooks/index.html?path=zettel.ipynb) 
+
+[Klausur] (./2026-27-Inf_Brueck_1_loes.pdf)
