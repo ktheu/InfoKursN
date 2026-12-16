@@ -5,15 +5,15 @@
 - 30.09.2026: Exkursionstag
 - 07.10.2026: Grundlagen bis GL3 (einschließlich), Jupyter Notebooks  
 - 14.10.2026: Grundlagen fertig, Aufgaben + Übungen zu Grundlagen
-- 21.10.2026: Grundlagen: Bedingungen und Schleifen, Aufgaben + Übungen 
+- 21.10.2026: Bedingungen: Bedingungen und Schleifen, Aufgaben + Übungen 
 - Herbstferien
 - 04.11.2026: jwinf-Trainingsaufgaben zu Bedingungen und Schleifen  
-- 11.11.2026: Grundlagen: Listen... bis einschließlich Schleifen über Listen, Informatik-Biber
-- 18.11.2026: Grundlagen: Zufallszahlen, Aufgaben + Übungen zu Listen und Zufallszahlen
-- 25.11.2026: Grundlagen: Funktionen, jwinf-Aufgaben zu Funktionen
-- 02.12.2026: 
+- 11.11.2026: Listen: Listen... bis einschließlich Schleifen über Listen, Informatik-Biber
+- 18.11.2026: Listen: Zufallszahlen, Aufgaben + Übungen zu Listen und Zufallszahlen
+- 25.11.2026: Listen: Funktionen, jwinf-Aufgaben zu Funktionen
+- 02.12.2026: Listen: Wiederholung Funktionen, Wiederholung für Klassenarbeit
 - 09.12.2026: Klassenarbeit
-- 16.12.2026:
+- 16.12.2026: Listen: Dateien, Fehler: bis vor Debugger, Aufgaben + Übungen zu Dateien und Fehlern
 - Weihnachtsferien
 - 13.01.2027:  
 - 20.01.2027:
