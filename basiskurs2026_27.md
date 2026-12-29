@@ -19,8 +19,8 @@
 - 03.12.2026 Informationsgesellschaft und Datensicherheit (Basiskurs) bis vor Diffie-Hellman-Schlüsselaustausch
 - 04.12.2026 Informationsgesellschaft und Datensicherheit (Basiskurs) Diffie-Hellman-Schlüsselaustausch und RSA-Verschlüsselung
 - 10.12.2026 Informationsgesellschaft und Datensicherheit (Basiskurs) bis vor Datensicherheit und Datenschutz
-- 17.12.2026
-- 18.12.2026
+- 17.12.2026 Informationsgesellschaft und Datensicherheit (Basiskurs) bis Ende
+- 18.12.2026 Informationsgesellschaft und Datensicherheit (Basiskurs) Übungen 
 - Weihnachtsferien
 - 14.01.2027
 - 15.01.2027
