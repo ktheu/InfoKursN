@@ -31,7 +31,7 @@
 - [ASCII, Unicode, UTF-8](https://ktheu.github.io/Infokurs_Uebungen/notebooks/index.html?path=unicode_uebungen.ipynb)
 - [Digitalisierung von Bildern und Audio](https://ktheu.github.io/Infokurs_Uebungen/notebooks/index.html?path=digitalisierung_uebungen.ipynb)
 - [Rechnernetze](https://ktheu.github.io/Infokurs_Uebungen/notebooks/index.html?path=netze_uebungen.ipynb)
-- [Filius1](https://ktheu.github.io/Infokurs_Uebungen/notebooks/index.html?path=filius_uebungen.ipynb) - [Filius2](https://ktheu.github.io/Infokurs_Uebungen/notebooks/index.html?path=filius_uebungen2.ipynb) |
+- [Filius1](https://ktheu.github.io/Infokurs_Uebungen/notebooks/index.html?path=filius_uebungen.ipynb) - [Filius2](https://ktheu.github.io/Infokurs_Uebungen/notebooks/index.html?path=filius_uebungen2.ipynb)
 - [Datensicherheit1](https://ktheu.github.io/Infokurs_Uebungen/notebooks/index.html?path=datensicherheit1_uebungen.ipynb) - Skytale, Caesar, Permutation, Vigenère, One-Time-Pad 
 
 
