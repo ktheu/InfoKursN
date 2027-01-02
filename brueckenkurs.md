@@ -47,4 +47,4 @@
 
 [Tagebuch](./brueckenkurs2026_27.md) - [Merkhilfen](./merkhilfen/merkhilfen.md) - [Jupyterlite](https://ktheu.github.io/Infokurs_Uebungen/notebooks/index.html?path=zettel.ipynb) 
 
-[Klausur](./2026-27-Brueck_1_loes.pdf)
+[Kursvorstellung](./kursvorstellung.md)
