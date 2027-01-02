@@ -2,15 +2,7 @@
 
 Mit dem Brückenkurs könnt ihr Informatik in der Kursstufe wählen. Ohne Brückenkurs geht das nicht.
 
-**Kurz gesagt:** Beide Kurse haben dieselben Themenbereiche. Der Leistungskurs geht tiefer, enthält mehr Theorie und endet mit einer schriftlichen Abiturprüfung.
-
-## Warum Informatik, wenn KI doch programmieren kann?
-
-- **Ergebnisse beurteilen:** KI schreibt Programme, macht dabei aber auch Fehler. Die findet nur, wer den Code versteht.
-- **Probleme zerlegen:** In Informatik lernt ihr, eine große Aufgabe in kleine Teile zu zerlegen und jeden Teil genau zu beschreiben. Das braucht ihr, wenn ihr selbst programmiert, und auch, wenn eine KI das Programm für euch schreiben soll. Es hilft auch in anderen Fächern.
-- **KI verstehen:** KI ist selbst Informatik. Wer Algorithmen, Daten und Rechner kennt, kann besser einschätzen, was sie kann und was nicht. Wenn Zeit ist, schauen wir uns im Basiskurs an, wie neuronale Netze und Sprachmodelle funktionieren.
-- **Mitreden:** Software und KI verändern fast jeden Beruf. Auch beim Datenschutz und bei der Sicherheit braucht es Menschen, die sich auskennen und Entscheidungen treffen.
-- **Spaß:** Es ist ein gutes Gefühl, wenn ein eigenes Programm läuft und man weiß, warum.
+Beide Kurse haben dieselben Themenbereiche. Der Leistungskurs geht tiefer, enthält mehr Theorie und endet mit einer schriftlichen Abiturprüfung.
 
 ## Die Kurse im Vergleich
 
